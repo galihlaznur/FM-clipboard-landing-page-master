@@ -68,6 +68,10 @@ body {
     &.button--mac {
       background-color: var(--Blue-100);
     }
+
+    &:hover {
+      filter: brightness(1.1);
+    }
   }
 }
 
